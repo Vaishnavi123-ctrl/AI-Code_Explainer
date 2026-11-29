@@ -21,28 +21,29 @@ AI Code Explainer is a Python-based application that helps beginners understand 
 - AST
 - Matplotlib
 
+
 ## Project Screenshots
 
-### Welcome Page
+### 1. Welcome Page
 ![Welcome Page](githubproject/welcomepage.png)
 
-### About Project
-![About Project](githubproject/aboutproject.png)
+### 2. Code Input
+![Code Input](githubproject/codepast.png)
 
-### Code Analysis
+### 3. Code Analysis
 ![Code Analysis](githubproject/analysis.png)
 
-### Code Explanation
-![Code Explanation](githubproject/explain.png)
-
-### Code Quality
-![Code Quality](githubproject/quality.png)
-
-### Code Visualization
+### 4. Code Visualization
 ![Code Visualization](githubproject/visualization.png)
 
-### Code Input
-![Code Input](githubproject/codepast.png)
+### 5. Code Explanation
+![Code Explanation](githubproject/explain.png)
+
+### 6. Code Quality
+![Code Quality](githubproject/quality.png)
+
+### 7. About Project
+![About Project](githubproject/aboutproject.png)
 
 ## Installation
 
