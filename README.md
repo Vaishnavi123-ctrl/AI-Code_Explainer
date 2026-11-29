@@ -27,11 +27,11 @@ AI Code Explainer is a Python-based application that helps beginners understand 
 ### 1. Welcome Page
 ![Welcome Page](githubproject/welcomepage.png)
 
-### 2. Code Input
-![Code Input](githubproject/codepast.png)
-
-### 3. Code Analysis
+### 2. Code Analysis
 ![Code Analysis](githubproject/analysis.png)
+
+### 3. Code Input
+![Code Input](githubproject/codepast.png)
 
 ### 4. Code Visualization
 ![Code Visualization](githubproject/visualization.png)
